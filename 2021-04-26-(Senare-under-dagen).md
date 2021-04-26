@@ -1,0 +1,1 @@
+Nu senare under dagen fixade jag det sista på yardoc så att den är helt klar. All kod är dokumenterad och alla funktioner på hemsidan är testade så att de ska fungera.
